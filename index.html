@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DukanFlow | Support & Developer Portal</title>
+  <title>M. Uwais Baig | App Developer</title>
   <style>
     :root {
       --primary: #3F51B5;
@@ -39,67 +39,115 @@
     header {
       background-color: var(--card-bg);
       border-bottom: 1px solid var(--border);
-      padding: 24px 16px;
+      padding: 40px 16px;
       text-align: center;
     }
-    .logo-container {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 12px;
+    .profile-container {
+      max-width: 640px;
+      margin: 0 auto;
     }
-    .brand-mark {
-      background: linear-gradient(135deg, var(--primary), var(--accent));
-      width: 48px;
-      height: 48px;
-      border-radius: 12px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: white;
-      font-weight: bold;
-      font-size: 24px;
-      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-    }
-    h1 {
-      margin: 0;
-      font-size: 24px;
-      font-weight: 700;
+    .profile-title {
+      font-size: 28px;
+      font-weight: 800;
       letter-spacing: -0.025em;
+      margin: 0 0 8px 0;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .profile-subtitle {
+      font-size: 16px;
+      color: var(--text-muted);
+      margin: 0;
     }
     main {
       flex: 1;
       max-width: 640px;
       margin: 40px auto;
       padding: 0 20px;
+      width: 100%;
+      box-sizing: border-box;
     }
-    .card {
+    .apps-title {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 24px;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 8px;
+    }
+    .app-card {
       background-color: var(--card-bg);
       border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 32px;
+      padding: 24px;
+      margin-bottom: 20px;
       box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
-    h2 {
-      font-size: 20px;
-      margin-top: 0;
-      margin-bottom: 16px;
+    .app-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    }
+    .app-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .app-name {
+      font-size: 18px;
+      font-weight: 700;
+      margin: 0;
+    }
+    .app-tag {
+      font-size: 12px;
+      padding: 4px 8px;
+      border-radius: 12px;
+      background-color: var(--bg);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      font-weight: 500;
+    }
+    .app-description {
+      margin: 0 0 16px 0;
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+    .app-links {
+      display: flex;
+      gap: 12px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .app-links a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .app-links a:hover {
+      text-decoration: underline;
+    }
+    .contact-card {
+      background: linear-gradient(135deg, rgba(63, 81, 181, 0.05), rgba(13, 148, 136, 0.05));
+      border: 1px dashed var(--accent);
+      border-radius: 16px;
+      padding: 24px;
+      text-align: center;
+      margin-top: 40px;
+    }
+    .contact-card h3 {
+      margin: 0 0 8px 0;
       color: var(--primary);
     }
-    p {
-      margin-top: 0;
-      margin-bottom: 24px;
-    }
-    .app-meta {
+    .contact-card p {
+      margin: 0 0 16px 0;
       font-size: 14px;
       color: var(--text-muted);
-      margin-bottom: 24px;
     }
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 12px 24px;
+      padding: 10px 20px;
       border-radius: 8px;
       font-weight: 600;
       text-decoration: none;
@@ -108,79 +156,92 @@
       color: white;
       border: none;
       cursor: pointer;
-      font-size: 16px;
+      font-size: 14px;
     }
     .btn:hover {
       opacity: 0.9;
-      transform: translateY(-1px);
-    }
-    .btn-secondary {
-      background-color: transparent;
-      color: var(--text);
-      border: 1px solid var(--border);
-      margin-left: 12px;
-    }
-    .btn-secondary:hover {
-      background-color: var(--border);
-    }
-    .links-section {
-      margin-top: 32px;
-      padding-top: 24px;
-      border-top: 1px solid var(--border);
-      display: flex;
-      gap: 16px;
-      justify-content: center;
-    }
-    .links-section a {
-      color: var(--accent);
-      text-decoration: none;
-      font-weight: 500;
-      font-size: 14px;
-    }
-    .links-section a:hover {
-      text-decoration: underline;
     }
     footer {
       text-align: center;
-      padding: 24px 16px;
+      padding: 40px 16px;
       color: var(--text-muted);
-      font-size: 14px;
+      font-size: 13px;
+      border-top: 1px solid var(--border);
+      background-color: var(--card-bg);
     }
   </style>
 </head>
 <body>
   <header>
-    <div class="logo-container">
-      <div class="brand-mark">D</div>
-      <h1>DukanFlow</h1>
+    <div class="profile-container">
+      <h1 class="profile-title">M. Uwais Baig</h1>
+      <p class="profile-subtitle">Mobile & Web App Developer</p>
     </div>
   </header>
 
   <main>
-    <div class="card">
-      <h2>App Support & Developer Contact</h2>
-      <p>DukanFlow is a modern, multi-outlet retail management and POS application designed for shop owners to streamline stock control, sales entry, and performance reporting.</p>
-      
-      <p>If you have any questions, feedback, or need technical assistance with your DukanFlow account, please get in touch with us. We are here to support your retail business flow.</p>
+    <h2 class="apps-title">My Applications</h2>
 
-      <div class="app-meta">
-        <strong>Developer:</strong> M. Uwais Baig<br>
-        <strong>Contact Email:</strong> uwaisbaig20@gmail.com
+    <!-- DukanFlow -->
+    <div class="app-card">
+      <div class="app-header">
+        <h3 class="app-name">DukanFlow</h3>
+        <span class="app-tag">Retail / POS</span>
       </div>
-
-      <a href="mailto:uwaisbaig20@gmail.com" class="btn">Email Support</a>
-      <a href="https://uwaisbaig.github.io/dukanflow-privacy/" class="btn btn-secondary" target="_blank">Privacy Policy</a>
-      
-      <div class="links-section">
+      <p class="app-description">Multi-outlet retail management and POS application for shop owners to track stock, log sales, and run analytics.</p>
+      <div class="app-links">
         <a href="https://uwaisbaig.github.io/dukanflow-privacy/" target="_blank">Privacy Policy</a>
         <span>&bull;</span>
         <a href="https://uwaisbaig.github.io/dukanflow-privacy/delete-account.html" target="_blank">Delete Account Request</a>
       </div>
     </div>
+
+    <!-- AzmFlow -->
+    <div class="app-card">
+      <div class="app-header">
+        <h3 class="app-name">AzmFlow</h3>
+        <span class="app-tag">Business / Inventory</span>
+      </div>
+      <p class="app-description">Sales, inventory control, and performance helper dashboard tailored for commercial retail businesses.</p>
+      <div class="app-links">
+        <a href="https://uwaisbaig.github.io/azmflow-privacy/" target="_blank">Privacy Policy</a>
+      </div>
+    </div>
+
+    <!-- Porch Light -->
+    <div class="app-card">
+      <div class="app-header">
+        <h3 class="app-name">Porch Light</h3>
+        <span class="app-tag">Smart Home / Security</span>
+      </div>
+      <p class="app-description">Intelligent security controller interface and scheduler for home porch lights and lighting zones.</p>
+      <div class="app-links">
+        <a href="https://uwaisbaig.github.io/porchlight_PrivacyPolicy/" target="_blank">Privacy Policy</a>
+      </div>
+    </div>
+
+    <!-- Snagd -->
+    <div class="app-card">
+      <div class="app-header">
+        <h3 class="app-name">Snagd</h3>
+        <span class="app-tag">Utility / Productivity</span>
+      </div>
+      <p class="app-description">Smart browser extension and productivity clipper for capturing web elements and bookmarks.</p>
+      <div class="app-links">
+        <span style="color: var(--text-muted); font-style: italic;">Available in Extension Stores</span>
+      </div>
+    </div>
+
+    <!-- Support Contact -->
+    <div class="contact-card">
+      <h3>Need Help?</h3>
+      <p>For support, inquiries, or bug reports regarding any of my apps, please reach out via email.</p>
+      <a href="mailto:uwaisbaig20@gmail.com" class="btn">Email Support (uwaisbaig20@gmail.com)</a>
+    </div>
   </main>
 
   <footer>
-    &copy; 2026 DukanFlow. All rights reserved.
+    &copy; 2026 M. Uwais Baig. All rights reserved.
   </footer>
 </body>
 </html>
